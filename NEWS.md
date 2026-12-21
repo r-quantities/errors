@@ -1,8 +1,10 @@
-# errors devel
+# errors 0.4.6
 
 - Fix PDG rounding (`digits="pdg"`) for uncertainties whose three highest
   order digits are 950-999, which are now rounded up to 1000 and keep two
   significant digits (@davidchall #70 addressing #65).
+- Fix infinite recursion in `cbind()`/`rbind()` methods with R-devel, where
+  the matched call now contains the name of the method (#71).
 
 # errors 0.4.5
 

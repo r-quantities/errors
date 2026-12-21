@@ -1,6 +1,6 @@
 ## Patch release
 
-Several fixes an improvements, addresses current ERROR.
+Addresses current ERROR for changes in R-devel (r91122).
 
 ## Test environments
 

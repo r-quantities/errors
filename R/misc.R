@@ -194,23 +194,26 @@ t.errors <- function(x) {
 #' cbind(0, rbind(x, y))
 #'
 #' @export
-cbind.errors <- function(..., deparse.level = 1) {
-  dots <- .deparse(list(...), substitute(list(...)), deparse.level)
+cbind.errors <- function(..., deparse.level = 1)
+  .bind(cbind, list(...), substitute(list(...)), deparse.level)
+
+#' @rdname cbind.errors
+#' @export
+rbind.errors <- function(..., deparse.level = 1)
+  .bind(rbind, list(...), substitute(list(...)), deparse.level)
+
+.bind <- function(fun, dots, symarg, deparse.level) {
+  dots <- .deparse(dots, symarg, deparse.level)
   errs <- lapply(dots, function(x) {
     e <- .e(x)
     dim(e) <- dim(x)
     e
   })
-  call <- as.character(match.call()[[1]])
   set_errors(
-    do.call(call, c(lapply(dots, unclass), deparse.level=deparse.level)),
-    as.numeric(do.call(call, c(errs, deparse.level=0)))
+    do.call(fun, c(lapply(dots, unclass), deparse.level=deparse.level)),
+    as.numeric(do.call(fun, c(errs, deparse.level=0)))
   )
 }
-
-#' @rdname cbind.errors
-#' @export
-rbind.errors <- cbind.errors
 
 #' @method all.equal errors
 #' @export
