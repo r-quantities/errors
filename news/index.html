@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">errors</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.4.5</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.4.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -33,9 +33,14 @@
   <main id="main" class="col-md-9"><div class="page-header">
 
       <h1>Changelog</h1>
-      <small>Source: <a href="https://github.com/r-quantities/errors/blob/v0.4.5/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
+      <small>Source: <a href="https://github.com/r-quantities/errors/blob/v0.4.6/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.4.6" id="errors-046">errors 0.4.6<a class="anchor" aria-label="anchor" href="#errors-046"></a></h2><p class="text-muted">CRAN release: 2026-12-23</p>
+<ul><li>Fix PDG rounding (<code>digits="pdg"</code>) for uncertainties whose three highest order digits are 950-999, which are now rounded up to 1000 and keep two significant digits (<a href="https://github.com/davidchall" class="external-link">@davidchall</a> <a href="https://github.com/r-quantities/errors/issues/70" class="external-link">#70</a> addressing <a href="https://github.com/r-quantities/errors/issues/65" class="external-link">#65</a>).</li>
+<li>Fix infinite recursion in <code><a href="https://rdrr.io/r/base/cbind.html" class="external-link">cbind()</a></code>/<code><a href="https://rdrr.io/r/base/cbind.html" class="external-link">rbind()</a></code> methods with R-devel, where the matched call now contains the name of the method (<a href="https://github.com/r-quantities/errors/issues/71" class="external-link">#71</a>).</li>
+</ul></div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.4.5" id="errors-045">errors 0.4.5<a class="anchor" aria-label="anchor" href="#errors-045"></a></h2><p class="text-muted">CRAN release: 2026-11-03</p>
 <ul><li>Fix <code><a href="https://rdrr.io/r/base/print.html" class="external-link">print()</a></code> method, which now correctly returns the object invisibly (<a href="https://github.com/r-quantities/errors/issues/64" class="external-link">#64</a>).</li>

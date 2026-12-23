@@ -1,5 +1,20 @@
 # Changelog
 
+## errors 0.4.6
+
+CRAN release: 2026-12-23
+
+- Fix PDG rounding (`digits="pdg"`) for uncertainties whose three
+  highest order digits are 950-999, which are now rounded up to 1000 and
+  keep two significant digits
+  ([@davidchall](https://github.com/davidchall)
+  [\#70](https://github.com/r-quantities/errors/issues/70) addressing
+  [\#65](https://github.com/r-quantities/errors/issues/65)).
+- Fix infinite recursion in
+  [`cbind()`](https://rdrr.io/r/base/cbind.html)/[`rbind()`](https://rdrr.io/r/base/cbind.html)
+  methods with R-devel, where the matched call now contains the name of
+  the method ([\#71](https://github.com/r-quantities/errors/issues/71)).
+
 ## errors 0.4.5
 
 CRAN release: 2026-11-03

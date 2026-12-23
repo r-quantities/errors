@@ -13,7 +13,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/r-quantities/errors/blob/v0.4.5/inst/CITATION)
+[`inst/CITATION`](https://github.com/r-quantities/errors/blob/v0.4.6/inst/CITATION)
 
 Ucar I, Pebesma E, Azcorra A (2018). “Measurement Errors in R.” *R
 Journal*, **10**(2), 549–557.

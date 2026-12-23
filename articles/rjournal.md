@@ -14,8 +14,8 @@ limitations and future work of computing with errors.
 
 $`\newcommand{\E}{\mathbb{E}}`$
 
-This manuscript corresponds to `errors` version 0.4.5 and was typeset on
-2026-11-04.  
+This manuscript corresponds to `errors` version 0.4.6 and was typeset on
+2026-12-23.  
 For citations, please use the version published in the R Journal (see
 `citation("errors")`).
 
